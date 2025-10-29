@@ -211,10 +211,6 @@ Developed openly on X (@William54656169) and GitHub (willstar777). Community fee
 
 ## References
 
-1. Einstein, A. (1915). *Field Equations of Gravitation*.
-2. Bekenstein, J. D. (1973). *Black Holes and Entropy*. Phys. Rev. D.
-3. Verlinde, E. (2011). *On the Origin of Gravity*. JHEP.
-4. Planck Collaboration (2020). *Cosmological Parameters*.
 5. Cawley, W. (2025). *EDGE Drafts*. GitHub: willstar777.
 
 ---
