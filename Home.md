@@ -225,15 +225,8 @@ This is just the beginning.
 
 This work is self-published and developed through open discussion on X (@William54656169) and GitHub (willstar777). Feedback from the physics community is welcomed.
 
----
+--
 
-## References
-
-1. Verlinde, E. (2011). *On the Origin of Gravity and the Laws of Newton*. JHEP.
-2. Bekenstein, J. D. (1973). *Black Holes and Entropy*. Phys. Rev. D.
-3. Hawking, S. W. (1975). *Particle Creation by Black Holes*. Comm. Math. Phys.
-4. Cawley, W. (2025). *EDGE Framework Drafts*. GitHub: willstar777.
-5. Planck Collaboration (2020). *Planck 2018 Results. VI. Cosmological Parameters*.
 
 ---
 
