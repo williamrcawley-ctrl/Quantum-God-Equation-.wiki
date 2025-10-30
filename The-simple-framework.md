@@ -211,7 +211,7 @@ Developed openly on X (@William54656169) and GitHub (willstar777). Community fee
 
 ## References
 
-5. Cawley, W. (2025). *EDGE Drafts*. GitHub: willstar777.
+5. Cawley, W. (2024). *EDGE Drafts*. GitHub: willstar777.
 
 ---
 
