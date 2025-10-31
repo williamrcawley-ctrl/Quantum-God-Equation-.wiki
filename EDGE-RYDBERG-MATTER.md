@@ -175,9 +175,7 @@ Built with Grok-4 (xAI), SymPy, and late-night X threads. Dedicated to the cats 
 
 ## **References**  
 1. Cawley, W. (2025). *EDGE Framework Posts*, X.com/@William54656169  
-2. Verlinde, E. (2010). *On the Origin of Gravity*, arXiv:1001.0785  
-3. Holmlid, L. (2015). *Rydberg Matter in Space*, Astrophys. Space Sci.  
-4. JWST LRD Collaboration (2025). *Nature*, 631, 7921  
+
 
 ---
 
