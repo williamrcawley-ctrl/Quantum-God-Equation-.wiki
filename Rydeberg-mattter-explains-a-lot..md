@@ -1,5 +1,5 @@
 # **Rydberg Matter: A Unified Baryonic Model for Dark Matter, Galaxy Dynamics, and Cosmic Evolution**  
-*Submitted to Nature — 02 November 2025*  
+
 *William Cawley¹,²,*  
 ¹Space Kitty Nanotechnology, Earth  
 ²@William54656169 on X  
