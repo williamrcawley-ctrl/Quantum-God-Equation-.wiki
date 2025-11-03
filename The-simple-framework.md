@@ -118,7 +118,7 @@ Drives **cosmic expansion**: the universe’s horizon grows → \( S_{\text{hol}
 
 ### 5.1 The Cosmic Horizon
 
-The observable universe has a cosmological event horizon with radius \( R_h \approx 16 \) billion light-years.
+The affectable universe has a cosmological event horizon with radius \( R_h \approx 16 \) billion light-years.
 
 Area:
 \[
