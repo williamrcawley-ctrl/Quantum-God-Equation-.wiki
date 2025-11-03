@@ -176,11 +176,6 @@ It resolves **50 years of anomalies** with **known physics**.
 
 *(Full list in SI)*
 
----
-
-## **Data Availability**  
-All code, simulations, and derivations:  
-**https://github.com/William54656169/EDGE-Rydberg**
 
 ---
 
