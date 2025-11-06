@@ -154,25 +154,7 @@ It resolves **50 years of anomalies** with **known physics**.
 ## **Methods**  
 *(Detailed derivations, simulations, and data analysis available in Supplementary Information)*
 
----
-
-## **References**  
-1. Bertone, G. et al. *Phys. Dark Univ.** 42*, 101355 (2023).  
-2. XENON Collaboration. *Phys. Rev. Lett.** 131*, 041003 (2023).  
-3. LUX-ZEPLIN. *Phys. Rev. Lett.** 132*, 101001 (2024).  
-4. Planck Collaboration. *A&A** 641*, A6 (2020).  
-5. Holmlid, L. *J. Cluster Sci.** 33*, 360 (2022).  
-6. Harper, G. M. et al. *ApJL** 965*, L12 (2024).  
-7. Cawley, W. *EDGE-Rydberg I* (GitHub, 2025).  
-8. Navarro, J. F. et al. *ApJ** 490*, 493 (1997).  
-9. McGaugh, S. et al. *Phys. Rev. Lett.** 124*, 201102 (2020).  
-10. Clowe, D. et al. *ApJL** 648*, L109 (2006).  
-11. Holmlid, L. *Phys. Lett. A** 382*, 1585 (2018).  
-12. Chandra Team. *ATel** 16234 (2025).  
-13. JWST LRD Consortium. *Nature Astron.** (in press, 2025).  
-14. Cawley, W. *EDGE-Rydberg III* (GitHub, 2025).  
-15. eROSITA/CLASSIX. *A&A** 689*, A112 (2025).  
-16. Fermi/LAT. *ApJ** 912*, 45 (2025).  
+---(2025).  
 
 *(Full list in SI)*
 
