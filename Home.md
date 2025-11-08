@@ -3,7 +3,8 @@ Welcome to the Quantum-God-Equation- wiki!
 
 **William Cawley**  
 *Independent Researcher*  
-@William54656169 | GitHub: willstar777  
+@William54656169 | GitHub: willstar777   Extended Entropy-Driven Gravitation Effect (EDGE): A Novel Entropic Framework for Gravity and Fundamental Interactions
+https://www.linkedin.com/pulse/extended-entropy-driven-gravitation-effect-edge-novel-william-cawley-v1rcf?utm_source=share&utm_medium=member_android&utm_campaign=share_via
 *October 28, 2025*
 
 ---
@@ -173,7 +174,6 @@ Quasiparticle Lagrangians model these as effective theories:
 where \( S(\phi) \) is field-dependent entropy.
 
 ---
-
 ## 7. Testable Predictions
 
 1. **Dynamic Dark Energy**:
@@ -232,7 +232,8 @@ This work is self-published and developed through open discussion on X (@William
 
 **© William Cawley, 2025. All rights reserved.**  
 *Share, discuss, and build upon—entropy demands it.* 😎
-
+ Extended Entropy-Driven Gravitation Effect (EDGE): A Novel Entropic Framework for Gravity and Fundamental Interactions
+https://www.linkedin.com/pulse/extended-entropy-driven-gravitation-effect-edge-novel-william-cawley-v1rcf?utm_source=share&utm_medium=member_android&utm_campaign=share_via
 ---
 
 **Let me know if you'd like a LaTeX version, PDF export, or an illustrated diagram pack for X/GitHub!**
