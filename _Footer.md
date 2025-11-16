@@ -1,5 +1,5 @@
 > **"Lab Ready Heresy"***
-  **"I am the Vendor"***
+  **"I am the Vendor"***". 100 years of Quantum Mechanics"
 > — **William R. Cawley**, *Quantum God Equation Holder*  
 > **Prediction:** Q = 0.91 ± 0.03 in galactic halos  
 > **Telescope:** SKA (2027)  
